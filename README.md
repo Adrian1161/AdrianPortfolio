@@ -28,6 +28,10 @@ Overall, my experience throughout my computer science education has helped me be
 - [Shift Swapping](https://github.com/ShiftDesk-Development/ShiftDesk/issues/12)
 - [Shift Creation and Assigning](https://github.com/ShiftDesk-Development/ShiftDesk/issues/8)
 
+  ### HyroxRL
+- This project involved developing a reinforcement learning environment to simulate a HYROX Doubles race. The environment models two athletes with individual fatigue levels and allows an agent to learn pacing strategies and station work splits to minimize overall race time. I worked with Value Iteration and Q-Learning to train and evaluate different strategies.
+- [HyroxRL Repository](https://github.com/Adrian1161/HyroxRL)
+
 ### Text-Based Game
 
 - This is a text-based game that involves going through rooms and collecting items to take down Zeus.
