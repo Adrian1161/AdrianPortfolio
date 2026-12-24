@@ -36,27 +36,6 @@ Overall, my experience throughout my computer science education has helped me be
 - Enhancements for this project are going to include a better game menu, converting the program into C++, and adding a database to store player progress.
 
 
-## Software Design and Engineering
-
-Text based game artifact one updated code. Link will send you to orginal code along with narrative.
-
-- [Software design Github Repository](https://github.com/Adrian1161/CS-499-Software-Design)
-
-
-## Algorithms and Data Structures
-
-Text based game artifact two updated code. Link will send you to orginal code along with narrative.
-
-- [Data structures Github Repository](https://github.com/Adrian1161/CS-499-Algorithms-Data-Structures)
-
-
-## Databases
-
-Text based game artifact three updated code. Link will send you to orginal code along with narrative.
-
-- [Databases Repository](https://github.com/Adrian1161/CS-499-Databases)
-
-
 ## Other Projects
 
 ### Intelligent-Agent
@@ -64,10 +43,12 @@ Text based game artifact three updated code. Link will send you to orginal code 
 - This project had me create an agent that would be thrown in a enviroment that it would have to learn how to navigate. I did this by setting up a Q-Learning algorithm so the agent could decide what the best choice at the time would be.
 - [CS-370-intelligent-agent](https://github.com/Adrian1161/CS-370-intelligent-agent)
 
+
 ### Fullstack with MEAN
 
 - This project is had me create a fullstack application that was used for a travel agency. The project required me to set up a way for users to create an account in order to book trips.
 - [CS-465](https://github.com/Adrian1161/cs465-fullstack) Switch to branch module7.
+
 
 ### Weight tracker app
 
