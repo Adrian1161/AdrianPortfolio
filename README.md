@@ -17,7 +17,7 @@ Overall, my experience throughout my computer science education has helped me be
 
 ## Projects
 
-  ShiftDesk
+  ###ShiftDesk
 - ShiftDesk is a team-developed employee scheduling application built using Ruby on Rails. The application allows managers to create and manage employee schedules while allowing employees to view their shifts and submit shift swap requests. Managers can review and approve or reject these requests. The project involved database management, user authentication, role-based permissions, automated testing, and collaborative development using Git and GitHub.
 - [ShiftDesk](https://github.com/ShiftDesk-Development/ShiftDesk)
 - [Edit/Delete Shift](https://github.com/ShiftDesk-Development/ShiftDesk/issues/56)
@@ -26,7 +26,7 @@ Overall, my experience throughout my computer science education has helped me be
 - [Shift Creation and Assigning](https://github.com/ShiftDesk-Development/ShiftDesk/issues/8)
 
 
-  Text Based Game
+  ###Text Based Game
 - This is a text based game that involves going through rooms and collecting items to take down zeus.
 - [IT-145 Repository](https://github.com/Adrian1161/IT-145)
 - [Code review](https://youtu.be/yAwPEr1xpZg)
