@@ -2,9 +2,28 @@
 
 
 ## Self-assessment
-I first started to learn computer science around 2022 and since then I have learned a lot about the field of computer science. I have learned how to work in multiple languages. Those being Python, JavaScript, and C++. I have also learned to work in databases management systems. The ones I am most familiar with are MySQL and MongoDB. As I have worked on more projects for school some of those projects have required that I look at stakeholder feedback and use it to create software that meets their needs. This required me to be able to properly take in feedback and understand it so that I could best meet their needs. Along with this I have become very familiar with how to have proper data structures. Databases are another thing I have worked on. I had to create a project that involved implementing a database into a program that allows users to CREATE, READ, UPDATE, and DELETE. To add more to this, I have a project that had me build a RESTful API using Node.js and Express. This project was also connected to a database that was used for storing user profiles and booking history. This application was built using JWT for user authentication in order to add some security.
+I first started to learn computer science around 2022 and since then I have gained experience in several areas of software development. I have learned to work in multiple programming languages, including Python, JavaScript, C++, and Ruby. I have also gained experience working with database management systems, I am most familiar with MySQL, MongoDB, and SQLite.
+
+Throughout my coursework and projects, I have developed a better understanding of software design, data structures, algorithms, and database integration. I have also gained experience working with stakeholder feedback and using it to develop software that meets specific needs. This has helped me improve my ability to understand requirements, evaluate feedback, and make changes that improve the overall functionality of an application.
+
+One of my more significant projects I have worked on is ShiftDesk, a team-developed employee scheduling application built using Ruby on Rails. During development, I worked on implementing features that allowed managers to edit and delete shifts, as well as approve or reject employee shift swap request. This required me to work with existing application functionality, understanding how different parts of the system interacted, and make changes without disrupting other features. I also gained experience working with Git and GitHub for version control and collaborating with other team members through branches and pull request.
+
+Another important part of my development experience has been software testing. While working on ShiftDesk, I used RSpec and Cucumber to test application functionality and verify that new features worked as expected. I also worked with automated testing and code quality tools to identify issues and ensure that changes did not negatively affect existing functionality. This helped me better understand the importance of testing throughout the software development process rather than waiting until the end.
+
+In addition to ShiftDesk, I have worked on projects involving RESTful APIs, database integration, and authentication. For example, I developed a full-stack application using Node.js and Express that connected to a database to store user profiles and booking history. I also implemented JWT authentication to help secure user accounts. These experiences have helped me develop a better understanding of how different components of an application work together.
+
+Overall, my experience throughout my computer science education has helped me become more comfortable with learning new technologies, solving problems, and developing software that meets user requirements. I have gained experience working independently as well as collaborating with others on larger projects. As I continue developing my skills, I want to focus on improving my backend development abilities, learning more about software architecture, and gaining additional experience building applications that are reliable, maintainable, and useful to their intended users.
+
 
 ## Projects
+
+  ShiftDesk
+- ShiftDesk is a team-developed employee scheduling application built using Ruby on Rails. The application allows managers to create and manage employee schedules while allowing employees to view their shifts and submit shift swap requests. Managers can review and approve or reject these requests. The project involved database management, user authentication, role-based permissions, automated testing, and collaborative development using Git and GitHub.
+- [ShiftDesk](https://github.com/ShiftDesk-Development/ShiftDesk)
+- [Edit/Delete Shift](https://github.com/ShiftDesk-Development/ShiftDesk/issues/56)
+- [Approve or Reject Shift Swap Requests](https://github.com/ShiftDesk-Development/ShiftDesk/issues/55)
+- [Shift Swapping](https://github.com/ShiftDesk-Development/ShiftDesk/issues/12)
+- [Shift Creation and Assigning](https://github.com/ShiftDesk-Development/ShiftDesk/issues/8)
 
   Text Based Game
 - This is a text based game that involves going through rooms and collecting items to take down zeus.
